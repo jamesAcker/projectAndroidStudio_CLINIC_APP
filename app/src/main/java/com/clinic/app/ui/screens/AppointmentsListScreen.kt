@@ -109,8 +109,8 @@ fun AppointmentsListScreen(
                 items(appointments) { appointment ->
                     AppointmentCard(
                         appointment = appointment,
-                        doctorName = appointment.doctorId.toString(), // TODO: получить имя врача из БД
-                        clinicName = appointment.clinicId.toString(), // TODO: получить имя клиники из БД
+                        doctorName = appointment.doctorId.toString(),
+                        clinicName = appointment.clinicId.toString(),
                         onCancel = {
                             appointmentViewModel.cancelAppointment(appointment.appointmentId)
                         }

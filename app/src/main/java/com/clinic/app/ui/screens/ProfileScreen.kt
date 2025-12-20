@@ -143,7 +143,6 @@ fun ProfileScreen(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    // Input fields
                     EditProfileField(
                         label = "Полное имя",
                         value = fullName,
@@ -176,11 +175,9 @@ fun ProfileScreen(
 
                     Spacer(modifier = Modifier.height(24.dp))
 
-                    // Save Button
                     CustomButton(
                         text = "Сохранить изменения",
                         onClick = {
-                            // ✅ ВЫЗЫВАЕМ ФУНКЦИЮ ИЗ VIEW MODEL
                             authViewModel.updateProfile(
                                 fullName = fullName,
                                 email = email,

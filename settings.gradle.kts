@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "clinic"
 include(":app")
+include(":wear")
